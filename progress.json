@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-04T14:07:27.609Z",
+  "generated_at": "2026-11-04T16:19:46.661Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -133,6 +133,17 @@
       "last_pushed_at": "2026-11-04T14:07:21.455Z",
       "language": "python",
       "lines": 54
+    },
+    "math:23": {
+      "kind": "math",
+      "id": "23",
+      "title": "Law of Large Numbers and Central Limit Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/23",
+      "path": "math/0023-law-of-large-numbers-and-central-limit-theorem",
+      "first_solved_at": "2026-11-04T16:19:44.729Z",
+      "last_pushed_at": "2026-11-04T16:19:44.729Z"
     }
   }
 }
