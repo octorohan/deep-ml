@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:02:04.444Z",
+  "generated_at": "2026-12-20T12:05:38.614Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -218,6 +218,17 @@
       "path": "math/0002-multivariate-calculus",
       "first_solved_at": "2026-12-20T12:02:02.942Z",
       "last_pushed_at": "2026-12-20T12:02:02.942Z"
+    },
+    "math:5": {
+      "kind": "math",
+      "id": "5",
+      "title": "Gradient Descent Updates",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/5",
+      "path": "math/0005-gradient-descent-updates",
+      "first_solved_at": "2026-12-20T12:05:37.030Z",
+      "last_pushed_at": "2026-12-20T12:05:37.030Z"
     }
   }
 }
