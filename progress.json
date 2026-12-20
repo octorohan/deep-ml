@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:28:59.021Z",
+  "generated_at": "2026-12-20T11:41:51.560Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -157,6 +157,19 @@
       "last_pushed_at": "2026-12-20T11:28:57.749Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-20T11:41:50.069Z",
+      "last_pushed_at": "2026-12-20T11:41:50.069Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
