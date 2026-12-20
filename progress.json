@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:24:24.423Z",
+  "generated_at": "2026-12-20T11:28:59.021Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -144,6 +144,19 @@
       "path": "math/0023-law-of-large-numbers-and-central-limit-theorem",
       "first_solved_at": "2026-11-04T16:19:44.729Z",
       "last_pushed_at": "2026-11-04T16:19:44.729Z"
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-20T11:28:57.749Z",
+      "last_pushed_at": "2026-12-20T11:28:57.749Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
