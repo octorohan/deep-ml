@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**14** solved · 6 problems · 0 labs · 6 math · 2 intuition
+**15** solved · 6 problems · 0 labs · 6 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -36,6 +36,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-20 | [solution](intuition/fair-share-fair-share) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-20 | [solution](intuition/match-score-match-score) |
+| [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-20 | [solution](intuition/walk-downhill-walk-downhill) |
 
 ---
 
